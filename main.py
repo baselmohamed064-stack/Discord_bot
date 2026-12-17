@@ -4,7 +4,7 @@ import discord
 import aiohttp
 from aiohttp import web
 
-# قراءة المفاتيح من إعدادات السيرفر (Environment Variables)
+
 DISCORD_TOKEN = os.environ.get("DISCORD_TOKEN")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 
@@ -48,7 +48,7 @@ class MyClient(discord.Client):
                                 candidates = data.get("candidates", [])
                                 if candidates and "content" in candidates[0]:
                                     reply = candidates[0]["content"]["parts"][0]["text"]
-                                    # تقسيم الإجابة وبعتها كاملة لو أطول من 2000 حرف
+                                    
                                     for i in range(0, len(reply), 2000):
                                         await message.channel.send(reply[i:i+2000])
                                 else:
@@ -65,7 +65,7 @@ intents = discord.Intents.default()
 intents.message_content = True
 client = MyClient(intents=intents)
 
-# سيرفر الويب الوهمي عشان Render ميفصلش البوت
+
 async def handle(request):
     return web.Response(text="Bot is alive!")
 
