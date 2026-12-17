@@ -18,7 +18,7 @@ class MyClient(discord.Client):
 
         if message.content.startswith("مين عمك"):
             await message.channel.send("باسل")
-        if message.content.startswith("مين الملكه")
+        if message.content.startswith("مين الملكه"):
             await message.channel.send("مي💅🏻")    
 
         elif message.content.startswith("one"):
