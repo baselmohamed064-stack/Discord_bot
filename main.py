@@ -18,6 +18,8 @@ class MyClient(discord.Client):
 
         if message.content.startswith("مين عمك"):
             await message.channel.send("باسل")
+        if message.content.startswith("مين الملكه")
+            await message.channel.send("مي💅🏻")    
 
         elif message.content.startswith("one"):
             await message.add_reaction("1\uFE0F\u20E3")
